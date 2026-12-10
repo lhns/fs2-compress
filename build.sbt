@@ -9,7 +9,7 @@ lazy val V = (
   lz4 = "1.8.1",
   munitCatsEffect = "2.2.1",
   snappy = "1.1.10.12",
-  zip4j = "2.11.6",
+  zip4j = "2.12.0",
   zstdJni = "1.5.7-26"
 )
 
