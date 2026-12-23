@@ -8,7 +8,7 @@ lazy val V = (
   logbackClassic = "1.6.6",
   lz4 = "1.8.1",
   munitCatsEffect = "2.2.1",
-  snappy = "1.1.10.12",
+  snappy = "1.1.10.13",
   zip4j = "2.11.6",
   zstdJni = "1.5.7-26"
 )
